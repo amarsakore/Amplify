@@ -3,9 +3,8 @@
 A small macOS menu bar app that boosts your Mac's volume beyond 100% and lets you switch output devices. It's styled like the Control Center Sound module, with native Liquid Glass on macOS 26 and the standard frosted panel on earlier versions.
 
 <p align="center">
-  <img src="docs/panel.png" width="290" alt="Amplify panel: volume slider with booster toggle, output device and Sound Settings">
-  &nbsp;&nbsp;
-  <img src="docs/settings.png" width="262" alt="Amplify panel with settings open: Start at Login and Booster Strength 125–200%">
+  <img src="docs/panel.png" width="259" align="top" alt="Amplify panel: volume slider with booster toggle, output device and Sound Settings">
+  <img src="docs/settings.png" width="259" align="top" alt="Amplify panel with settings open: Start at Login and Booster Strength 125–200%">
 </p>
 <p align="center"><sub>Left: the panel. Right: with the gear menu open.</sub></p>
 
