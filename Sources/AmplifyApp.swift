@@ -28,7 +28,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             exit(0)
         }
         if let i = CommandLine.arguments.firstIndex(of: "--latency"), i + 1 < CommandLine.arguments.count {
-            let lines = TapEngine.probeLatency(seconds: 3)
+            let lines = TapEngine.probeLatency(seconds: Double(ProcessInfo.processInfo.environment["PROBE_SECONDS"] ?? "3") ?? 3)
             try? lines.joined(separator: "\n").write(toFile: CommandLine.arguments[i + 1], atomically: true, encoding: .utf8)
             exit(0)
         }
